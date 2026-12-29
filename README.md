@@ -28,6 +28,6 @@ Speaker is noticeably louder by ear on my device. Curve estimate: about +7 dB at
 ## Uninstall
 Remove the module and reboot. If the phone does not boot, use KowSU safe mode.
 
-Use at your own risk. Earphone and call volume have not been confirmed by testing.
+Use at your own risk. Earphone volume has not been confirmed by testing.
 
 By @whoisfadi
